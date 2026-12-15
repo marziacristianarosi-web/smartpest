@@ -1,0 +1,7 @@
+parametro,valore,unita,stato,nota
+soglia_inferiore,10,°C,DA VERIFICARE,Valore di uso comune per i coleotteri scarabeidi; confermare su EFSA Pest Survey Card e Kistner-Thomas 2019 (J. Insect Sci.)
+soglia_superiore,30,°C,DA VERIFICARE,Troncamento della Tmax nel metodo della media modificata; confermare in letteratura
+inizio_accumulo,1,giorno dell'anno,CONVENZIONE,Accumulo dal 1 gennaio; i modelli sulla specie possono usare un'altra data di partenza
+percentile_inizio_volo,0.10,quantile,CALIBRAZIONE,Percentile delle osservazioni GBIF datate usato come inizio del volo (le osservazioni citizen science ritardano l'inizio reale)
+percentile_picco_volo,0.50,quantile,CALIBRAZIONE,Mediana delle osservazioni; non coincide necessariamente con il picco reale di volo
+percentile_fine_volo,0.90,quantile,CALIBRAZIONE,Percentile usato come fine del volo

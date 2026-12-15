@@ -9,3 +9,11 @@
 
 Nota: i file raster sono esclusi dal repository (.gitignore); si riscaricano da geodata.ucdavis.edu.
 Per il Portogallo (Azzorre) e' presente una popolazione stabilmente insediata, utile per il clima oceanico.
+
+## Aggiunti con il modulo fenologico
+| File | Contenuto |
+|---|---|
+| raw/worldclim/wc2.1_2.5m_tmin_*.tif, tmax_*.tif | Temperature minime e massime mensili WorldClim 2.1 (esclusi dal repository) |
+| parametri_fenologici.csv | Soglie termiche e percentili di calibrazione (stato di ogni parametro indicato) |
+| parametri_vite.csv | Date di riferimento delle fasi della vite (stime tipiche da sostituire) |
+| DATI_NECESSARI_FENOLOGIA.md | Elenco dei dati reali da reperire, con le fonti |
