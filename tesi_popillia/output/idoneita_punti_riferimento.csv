@@ -1,0 +1,13 @@
+"luogo","lon","lat","idoneita","sopra_soglia"
+"Novara (area infestata, Piemonte)",8.62,45.45,0.848512706021406,TRUE
+"Valle del Ticino (Lombardia)",8.85,45.4,0.833256725107799,TRUE
+"Langhe (Piemonte)",8.03,44.62,0.463983189966511,FALSE
+"Chianti Classico",11.25,43.47,0.620045089412743,FALSE
+"Montalcino",11.49,43.05,0.415807560137457,FALSE
+"Montepulciano",11.78,43.1,0.442576662945696,FALSE
+"Bolgheri",10.6,43.22,0.399873049226257,FALSE
+"San Gimignano",11.04,43.47,0.604832884628012,FALSE
+"Carmignano",11,43.8,0.703569943309913,FALSE
+"Colline Lucchesi",10.55,43.85,0.662617374745551,FALSE
+"Rufina-Pomino",11.5,43.85,0.71670278197299,FALSE
+"Scansano (Maremma)",11.32,42.68,0.317311270164379,FALSE

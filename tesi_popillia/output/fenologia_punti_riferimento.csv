@@ -1,0 +1,11 @@
+"luogo","lon","lat","volo_inizio","volo_picco","volo_fine","fioritura","invaiatura","vendemmia","sovrapp_fioritura_vendemmia","sovrapp_invaiatura_vendemmia","fine_volo_dopo_vendemmia","volo_inizio_data","volo_picco_data","volo_fine_data","fioritura_data","invaiatura_data","vendemmia_data","GDD_annui"
+"Novara (area infestata)",8.62,45.45,160,184,212,148,203,248,53,10,-36,"9 giu","3 lug","31 lug","28 mag","22 lug","5 set",1764.49230064104
+"Chianti Classico",11.25,43.47,171,195,225,158,215,268,55,11,-43,"20 giu","14 lug","13 ago","7 giu","3 ago","25 set",1642.00125438649
+"San Gimignano",11.04,43.47,160,185,213,148,205,247,54,9,-34,"9 giu","4 lug","1 ago","28 mag","24 lug","4 set",1891.25355125226
+"Montalcino",11.49,43.05,167,190,219,155,210,256,53,10,-37,"16 giu","9 lug","7 ago","4 giu","29 lug","13 set",1772.1583616534
+"Montepulciano",11.78,43.1,169,193,221,157,212,260,53,10,-39,"18 giu","12 lug","9 ago","6 giu","31 lug","17 set",1718.04631354381
+"Bolgheri",10.6,43.22,149,174,202,135,194,231,54,9,-29,"29 mag","23 giu","21 lug","15 mag","13 lug","19 ago",2221.53978065492
+"Carmignano",11,43.8,151,175,203,139,194,233,53,10,-30,"31 mag","24 giu","22 lug","19 mag","13 lug","21 ago",2122.10652580261
+"Colline Lucchesi",10.55,43.85,150,175,203,137,195,234,54,9,-31,"30 mag","24 giu","22 lug","17 mag","14 lug","22 ago",2102.94678760457
+"Rufina-Pomino",11.5,43.85,163,187,215,151,207,250,53,9,-35,"12 giu","6 lug","3 ago","31 mag","26 lug","7 set",1808.89234699529
+"Scansano (Maremma)",11.32,42.68,171,194,223,159,214,262,53,10,-39,"20 giu","13 lug","11 ago","8 giu","2 ago","19 set",1729.60167800594
