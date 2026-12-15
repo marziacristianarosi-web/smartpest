@@ -1,0 +1,38 @@
+Presenze dopo il filtraggio e lo sfoltimento:
+
+    Azzorre      Europa    Giappone NordAmerica 
+        179         635         478        6873 
+Warning message:
+[spatSample] fewer cells returned than requested 
+
+Variabili selezionate: bio10, bio6, bio18, bio12, bio15, bio19 
+
+Validazione (media per modello):
+# A tibble: 4 × 3
+  modello   AUC      TSS
+  <chr>   <dbl>    <dbl>
+1 gam     0.650  0.0746 
+2 gbm     0.615  0.111  
+3 glm     0.616  0.0710 
+4 rf      0.588 -0.00827
+
+Soglia ensemble (max TSS): 0.750  (TSS = 0.648)
+       soglia_ensemble idoneita_media_toscana_bbox quota_celle_sopra_soglia
+soglia            0.75                   0.5192292               0.04411765
+       quota_celle_con_estrapolazione
+soglia                      0.3581081
+                               luogo   lon   lat  idoneita sopra_soglia
+1  Novara (area infestata, Piemonte)  8.62 45.45 0.8485127         TRUE
+2       Valle del Ticino (Lombardia)  8.85 45.40 0.8332567         TRUE
+3                  Langhe (Piemonte)  8.03 44.62 0.4639832        FALSE
+4                   Chianti Classico 11.25 43.47 0.6200451        FALSE
+5                         Montalcino 11.49 43.05 0.4158076        FALSE
+6                      Montepulciano 11.78 43.10 0.4425767        FALSE
+7                           Bolgheri 10.60 43.22 0.3998730        FALSE
+8                      San Gimignano 11.04 43.47 0.6048329        FALSE
+9                         Carmignano 11.00 43.80 0.7035699        FALSE
+10                  Colline Lucchesi 10.55 43.85 0.6626174        FALSE
+11                     Rufina-Pomino 11.50 43.85 0.7167028        FALSE
+12                Scansano (Maremma) 11.32 42.68 0.3173113        FALSE
+
+Fatto. Risultati in output/
