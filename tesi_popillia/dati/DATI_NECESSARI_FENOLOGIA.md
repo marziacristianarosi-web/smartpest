@@ -14,6 +14,22 @@ Per ottenere date specifiche per anno servono i tre insiemi di dati seguenti.
 | **E-OBS** | https://www.ecad.eu , sezione "E-OBS" > Download | Griglia 0,1°, variabili `tn` e `tx`, dal 1950. Non richiede account per il download dal sito ECA&D. |
 | **Stazioni regionali** (preferibile per i vigneti) | Servizio Idrologico Regionale della Toscana, https://www.sir.toscana.it , archivio dati di termometria; Consorzio LaMMA, https://www.lamma.toscana.it | Serie di stazioni vicine alle aree vitate, valori giornalieri Tmin/Tmax. Verificare le condizioni di accesso e di riuso. |
 
+### Procedura già predisposta per ERA5-Land (verificata fino alla validazione)
+
+- Dataset: `derived-era5-land-daily-statistics` (CC BY 4.0, DOI 10.24381/cds.e9c9c792).
+- Richieste già validate in `dati/richieste_cds/` (variabile `2m_temperature`, statistica `daily_minimum` / `daily_maximum`,
+  fuso UTC+01:00, area N 46,2 - W 8,0 - S 42,2 - E 12,5). Costo: 365 su un limite di 400 per richiesta,
+  quindi **una richiesta per anno e per statistica** (68 richieste per il periodo 1991-2024).
+- L'area include il Piemonte orientale e la Lombardia, dove sono le osservazioni di *P. japonica* usate per calibrare le soglie.
+- **Cosa serve da lei** (solo lei può farlo):
+  1. registrarsi gratuitamente su https://cds.climate.copernicus.eu e copiare il token da https://cds.climate.copernicus.eu/how-to-api;
+  2. creare `~/.cdsapirc` con le righe `url: https://cds.climate.copernicus.eu/api` e `key: <token>`;
+  3. accettare la licenza CC-BY sulla pagina del dataset (scheda Download, sezione "Terms of use");
+  4. lanciare `pip install "earthkit-data[cds]"` e poi `python python/scarica_era5land.py --da 1991 --a 2024`;
+  5. lanciare `LC_ALL=C.UTF-8 Rscript R/03_fenologia_anni_era5land.R`.
+- Lo script di scarico è stato provato fino all'autenticazione (si ferma solo per l'assenza della chiave); il download
+  vero e proprio e il formato esatto dei NetCDF restituiti non sono stati verificati.
+
 Formato accettato dalle funzioni: tabella con colonne `data`, `tmin`, `tmax` per ciascun punto
 (`fenologia_da_serie()` in `R/funzioni_fenologia.R`).
 

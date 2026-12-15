@@ -17,3 +17,5 @@ Per il Portogallo (Azzorre) e' presente una popolazione stabilmente insediata, u
 | parametri_fenologici.csv | Soglie termiche e percentili di calibrazione (stato di ogni parametro indicato) |
 | parametri_vite.csv | Date di riferimento delle fasi della vite (stime tipiche da sostituire) |
 | DATI_NECESSARI_FENOLOGIA.md | Elenco dei dati reali da reperire, con le fonti |
+| richieste_cds/ | Richieste CDS validate per ERA5-Land (esempio per il 2023) |
+| raw/era5land/ | Destinazione dei NetCDF scaricati (esclusi dal repository) |
